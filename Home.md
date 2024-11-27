@@ -18,6 +18,6 @@ Why using the BPI-R4 in CRNA / SimulaMet?
 
 
 ## Table of contents
-- [Prototype Betterway 01](/Prototype‐betterway‐01.md) - first PoC-prototype
-- [UBUS notes](/ubus-notes.md) - notes in UBUS data retrieval
+- [Prototype Betterway 01](Prototype‐betterway‐01.md) - first PoC-prototype
+- [UBUS notes](ubus-notes.md) - notes in UBUS data retrieval
 
