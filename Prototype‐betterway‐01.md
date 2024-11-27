@@ -1,4 +1,4 @@
-# Prototype: Better Way 0.1
+# Prototype: `better-way-01`
 
 First prototype / first BPI-R4 at CRNA. 
 
