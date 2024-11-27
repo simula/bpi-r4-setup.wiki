@@ -14,5 +14,7 @@ Why using the BPI-R4 in CRNA / SimulaMet?
 - Community Documentation (Wiki): https://wiki.banana-pi.org/Banana_Pi_BPI-R4
 - Vendor documentation: https://docs.banana-pi.org/en/BPI-R4/BananaPi_BPI-R4
 - Hardware watchdog discussion (regarding BPI-R3 - sic): https://forum.banana-pi.org/t/bpi-r3-hardware-watchdog/15982
-
+- Ubus documentation:
+  - https://hackmd.io/@rYMqzC-9Rxy0Isn3zClURg/H1BY98bRw#UBUS-tools
+  - https://openwrt.org/docs/techref/ubus
 
