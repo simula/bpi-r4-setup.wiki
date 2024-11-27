@@ -28,7 +28,8 @@ Open ToDos:
 - Install OpenWRT RC instead of snapshot
 - Swap 4G modems with 5G ones.
 - Provide remote access for software development.
-
+- Attach SSD
+- Play with watchdog / Uboot rescue (if time permits)
 
 Note 2024-11-27: _Due to exams at UiO and the lack of availability OpenWRT release candidates this project is in hibernation-mode for the next weeks._
 

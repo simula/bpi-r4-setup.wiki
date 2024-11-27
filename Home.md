@@ -14,7 +14,10 @@ Why using the BPI-R4 in CRNA / SimulaMet?
 - Community Documentation (Wiki): https://wiki.banana-pi.org/Banana_Pi_BPI-R4
 - Vendor documentation: https://docs.banana-pi.org/en/BPI-R4/BananaPi_BPI-R4
 - Hardware watchdog discussion (regarding BPI-R3 - sic): https://forum.banana-pi.org/t/bpi-r3-hardware-watchdog/15982
-- Ubus documentation:
-  - https://hackmd.io/@rYMqzC-9Rxy0Isn3zClURg/H1BY98bRw#UBUS-tools
-  - https://openwrt.org/docs/techref/ubus
+- Personal homepage, nice articles on BananaPi (different articles in English and German. Change language if needed.)  https://www.fw-web.de/dokuwiki/doku.php?id=start
+
+
+## Table of contents
+- [Prototype Betterway 01](/Prototype‐betterway‐01.md) - first PoC-prototype
+- [UBUS notes](/ubus-notes.md) - notes in UBUS data retrieval
 
