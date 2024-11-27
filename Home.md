@@ -4,7 +4,7 @@
 
 Why using the BPI-R4 in CRNA / SimulaMet?
 
-- Banana Pi is an OpenSource hardware project. Schematic, specifications, etc. are openly available. Research results do not depend on property setup or platforms with restricted availability. 
+- Banana Pi is an OpenSource hardware project. Schematics, layouts, specifications, etc. are openly available. Research results do not depend on property setup or platforms with restricted availability. 
 - Modular design: 2x Mini-PCI Express (mPCIe), 2x M2, 2x GBIC for different configurations (optical fiber, 5G/cellular, WLAN, NVM SSD), Raspberry-PI inspired I/O connectivity.
 - More CPU and RAM configuration, suitable for deploying experiments in the field.
 
