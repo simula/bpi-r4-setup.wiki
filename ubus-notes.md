@@ -1,5 +1,3 @@
-# Ubus Notes
-
 Scratchpad with various notes regarding ubus data collection.
 
 ## Links / Resources

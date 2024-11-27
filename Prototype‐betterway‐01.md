@@ -1,6 +1,5 @@
-# Prototype: `better-way-01`
 
-First prototype / first BPI-R4 at CRNA. 
+First prototype / first BPI-R4 at CRNA. Hostname: `better-way-01`
 
 [[/images/betterway-01-01.jpeg]]
 [[/images/betterway-01-03.jpeg]]
