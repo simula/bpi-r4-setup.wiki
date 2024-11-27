@@ -3,9 +3,9 @@
 First prototype / first BPI-R4 at CRNA. 
 
 [[/images/betterway-01-01.jpeg]]
-[[/images/betterway-01-02.jpeg]]
 [[/images/betterway-01-03.jpeg]]
 
+[[/images/betterway-01-02.jpeg]]
 
 
 ## Purpose:
