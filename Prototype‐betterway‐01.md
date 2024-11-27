@@ -2,20 +2,26 @@
 
 First prototype / first BPI-R4 at CRNA. 
 
+[[/images/betterway-01-01.jpeg]]
+[[/images/betterway-01-02.jpeg]]
+[[/images/betterway-01-03.jpeg]]
+
+
+
 ## Purpose:
 
-Proof-of-concept prototyping of the BPI-R4 platform. Especially prototyping
-  - multiple cellular modems (5G)
-  - meta-data collection / ubus data retrieval
+Proof-of-Concept prototyping of the BPI-R4 platform. Prototyping:
+  - Multiple cellular modems (5G)
+  - Meta-data collection / ubus data retrieval
   - Execution of docker-base experiments
   - Overall device stability, suitability and usability in the context of CRNA.
 
 ## Current status
 
 The device is:
-- partially assembled (no SIM cards, no SSD)
-- OpenWRT snapshot installed (ask Jan for password)
-- running in the CRNA lab
+- Partially assembled (no SIM cards, no SSD)
+- Running OpenWRT snapshot (ask Jan for password)
+- Operating in the CRNA-lab
 
 Open ToDos:
 - Attach and configure SIM-cards. Note: https://openwrt.org/docs/guide-user/network/wan/wwan/ltedongle
@@ -33,7 +39,7 @@ Installed:
 - 2x Sierra Wireless MC7455 Qualcomm® Snapdragon™ X7 LTE-A (USB-ID: ID 1199:9071), mPCIe (to be replaced by 5G cards), 2x u.fl pigtails with antennas each.
 - 1x Quectel RM500Q-GL (USB-ID: 2c7c:0800), M2, 4x ipex-pigtail with antenna
 
-Not installed / missing / not available ( needed:
+Not installed / missing / needed:
 - SSD (m.2 NVME)
-- m2 5G Modem in mPCIe-slot using a mPCIe -> Required: 2x m.2 adapter wiring the USB-lanes (e.g. https://www.amazon.de/Adapter-Schl%C3%BCssel-Konverterplatine-Kompatibel-AX200NGW/dp/B091CWLJNM)
-- Glue for the ipex-pigtails (Actually needed? Possibly not).
+- m2 5G Modem in mPCIe-slot using a mPCIe -> Required: 2x m.2 adapter wiring USB-lanes (e.g. https://www.amazon.de/Adapter-Schl%C3%BCssel-Konverterplatine-Kompatibel-AX200NGW/dp/B091CWLJNM)
+- Glue for the ipex-pigtails (Actually needed? Possibly not)
