@@ -10,7 +10,7 @@ First prototype / first BPI-R4 at CRNA. Hostname: `better-way-01`
 ## Purpose:
 
 Proof-of-Concept prototyping of the BPI-R4 platform. Prototyping:
-  - Multiple cellular modems (5G)
+  - Multiple cellular modems 5G: Performance of 5G cards in miniPCIe slots. Notably: Is USB 2.0 a bottleneck? Are there 5G modems utilizing the PCIe-lane?
   - Meta-data collection / ubus data retrieval
   - Execution of docker-base experiments
   - Overall device stability, suitability and usability in the context of CRNA.
@@ -43,6 +43,6 @@ Installed:
 
 Not installed / missing / needed:
 - SSD: M.2 KeyM - _Size: 2280_, 1x PCIE lane
-- M.2 5G modem in mPCIe-slot using a mPCIe -> M.2 Key B adapter that wires the USB-lanes. (Note: Key B connector due to USB 3.0 lanes)
+- M.2 5G modem in mPCIe-slot using a mPCIe -> M.2 Key B adapter that wires the USB-lanes. (Note: Key B connector)
 - Glue for the ipex-pigtails (Actually needed? Possibly not - e.g. https://www.flyingtech.co.uk/product/receiver-antenna-fixing-glue-for-u-f-l-ipex-connectors/)
 - SIM cards
