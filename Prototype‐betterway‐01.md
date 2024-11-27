@@ -28,6 +28,7 @@ Open ToDos:
 - Swap 4G modems with 5G ones.
 - Provide remote access for software development.
 - Attach SSD
+- Check for build-in GPS receiver
 - Play with watchdog / Uboot rescue (if time permits)
 
 Note 2024-11-27: _Due to exams at UiO and the lack of availability OpenWRT release candidates this project is in hibernation-mode for the next weeks._
@@ -43,5 +44,5 @@ Installed:
 Not installed / missing / needed:
 - SSD (m.2 NVME)
 - m2 5G Modem in mPCIe-slot using a mPCIe -> m.2 adapter wiring USB-lanes (e.g. https://www.amazon.de/Adapter-Schl%C3%BCssel-Konverterplatine-Kompatibel-AX200NGW/dp/B091CWLJNM)
-- Glue for the ipex-pigtails (Actually needed? Possibly not)
+- Glue for the ipex-pigtails (Actually needed? Possibly not - e.g. https://www.flyingtech.co.uk/product/receiver-antenna-fixing-glue-for-u-f-l-ipex-connectors/)
 - SIM cards
