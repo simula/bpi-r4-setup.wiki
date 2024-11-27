@@ -16,7 +16,7 @@ Why using the BPI-R4 in CRNA / SimulaMet?
 - Personal homepage, nice articles on BananaPi (different articles in English and German. Change language if needed.)  https://www.fw-web.de/dokuwiki/doku.php?id=start
 
 
-## Table of contents
+## Table of Contents
 - [Prototype Betterway 01](Prototype‐betterway‐01) - first PoC-prototype
 - [UBUS notes](ubus-notes) - notes in UBUS data retrieval
 
