@@ -42,6 +42,6 @@ Installed:
 
 Not installed / missing / needed:
 - SSD (m.2 NVME)
-- m2 5G Modem in mPCIe-slot using a mPCIe -> Required: 2x m.2 adapter wiring USB-lanes (e.g. https://www.amazon.de/Adapter-Schl%C3%BCssel-Konverterplatine-Kompatibel-AX200NGW/dp/B091CWLJNM)
+- m2 5G Modem in mPCIe-slot using a mPCIe -> m.2 adapter wiring USB-lanes (e.g. https://www.amazon.de/Adapter-Schl%C3%BCssel-Konverterplatine-Kompatibel-AX200NGW/dp/B091CWLJNM)
 - Glue for the ipex-pigtails (Actually needed? Possibly not)
 - SIM cards
