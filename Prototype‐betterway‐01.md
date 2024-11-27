@@ -38,6 +38,7 @@ Installed:
 - BPI-R4 "package", i.e. PCB, case (vendor, metal), heat sink (active fan), Power-Supply
 - 2x Sierra Wireless MC7455 Qualcomm® Snapdragon™ X7 LTE-A (USB-ID: ID 1199:9071), mPCIe (to be replaced by 5G cards), 2x u.fl pigtails with antennas each.
 - 1x Quectel RM500Q-GL (USB-ID: 2c7c:0800), M2, 4x ipex-pigtail with antenna
+- 1x microSD, 32 GB
 
 Not installed / missing / needed:
 - SSD (m.2 NVME)
