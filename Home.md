@@ -14,7 +14,7 @@ Why using the BPI-R4 in CRNA / SimulaMet?
 - Vendor documentation: https://docs.banana-pi.org/en/BPI-R4/BananaPi_BPI-R4
 - Hardware watchdog discussion (regarding BPI-R3 - sic): https://forum.banana-pi.org/t/bpi-r3-hardware-watchdog/15982
 - Personal homepage, nice articles on BananaPi (different articles in English and German. Change language if needed.)  https://www.fw-web.de/dokuwiki/doku.php?id=start
-
+- Daniel is doing awesome stuff fixing PCIe on R4 for modems. Must read: https://forum.banana-pi.org/t/bpi-r4-how-to-activate-key-b-pcie2-11280000-solved/17295
 
 ## Table of Contents
 - [Prototype Betterway 01](Prototype‐betterway‐01) - first PoC-prototype
