@@ -25,7 +25,7 @@ The device is:
 Open ToDos:
 - Attach and configure SIM-cards. Note: https://openwrt.org/docs/guide-user/network/wan/wwan/ltedongle
 - Configure 5G modems to run in PCIE mode - note possible problems with the PCI bus: https://github.com/openwrt/openwrt/issues/14767. Note that this is a longer task that could include to research different drivers (especially alternatives to mbim) in OpenWRT, BananaPI or Quectel-Forums
-- Remaining 4G modems with 5G ones (one is swapped with a Minipcie -> 5G Adapter)
+- Swap Remaining 4G modems with 5G ones (one is swapped with a Minipcie -> 5G Adapter)
 - Provide remote access for software development.
 - Attach SSD
 - Check for build-in GPS receiver
