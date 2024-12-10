@@ -19,7 +19,7 @@ Proof-of-Concept prototyping of the BPI-R4 platform. Prototyping:
 
 The device is:
 - Partially assembled (no SIM cards, no SSD)
-- Running OpenWRT RC2 (ask Jan for password)
+- Running OpenWRT 24.10 RC2 (ask Jan for password)
 - Operating in the CRNA-lab
 
 Open ToDos:
