@@ -31,8 +31,6 @@ Open ToDos:
 - Check for build-in GPS receiver
 - Play with watchdog / Uboot rescue (if time permits)
 
-_Note 2024-11-27: Due to exams at UiO and the lack of available OpenWRT release candidates for the upcoming release, this project is in hibernation-mode for the next weeks._
-
 
 ## Bill of Materials
 Installed:
