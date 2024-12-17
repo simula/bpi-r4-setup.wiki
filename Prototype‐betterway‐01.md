@@ -30,7 +30,22 @@ Open ToDos:
 - Attach SSD
 - Check for build-in GPS receiver
 - Play with watchdog / Uboot rescue (if time permits)
+- Miscellaneous Testing done (c.f. 2024-12-16) on cellular performance
 
+### Performance improvements needed
+
+> When using the QMI-Drivers:
+> * The 5G module in the M.2 slots works fine in USB-Mode
+> * With lower datarates (i.e. >= 350 MBit/  and < 400 MBit/s), the 5G model works fine in USB 2.0 - minipci-slots - when set to PCIE-mode
+
+> In result, even in the minipci-slots, the 5G modules can be used for latency / loss measurements .. but higher 5G datarates are "out-of-scale" very soon.
+> What to try next - one can try of or more of these alternatives:
+> * Use Sinovoip stock OpenWRT (from earlier this year), to see if lspci has some output at the card is detected as a PCIE device. Check connection / datarates
+> * Use other drivers mbim or MH(?) to check for detected minipcie-devices.
+> * The PCIE-connectivity in an older (apu 2) box (red node). IIRC, there were no problems with PCIE, but the PCIE-generation is older
+> * Check of Minicpie -> m.2 key-B adapters that provide an active usb 3 hub on the pcie lane. By that, the card could be used in usb 3 mode
+> * Hope for OpenWRT to fix the bug
+> 
 
 ## Bill of Materials
 Installed:
@@ -126,4 +141,12 @@ uqmi -d /dev/cdc-wdm3 --get-data-status --get-signal-info
 ]
 ```
 
+After setting the module to PCIE-mode, it became unresponsive on the control-channel (i.e. `/dev/ttyUSB7`)
+
+
+`picocom /dev/ttyUSB7`:
+```
+AT+QCFG="data_interface",1,0
+AT+QCFG="pcie/mode",0
+```
 [[images/misc-testing-betterway-01/2024-12-16-telenor-sim-minipcie-qmi-usb.2.png]]
